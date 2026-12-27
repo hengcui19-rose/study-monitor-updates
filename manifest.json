@@ -1,17 +1,17 @@
 {
   "web": {
-    "versionCode": 130,
-    "versionName": "1.3.0",
+    "versionCode": 200,
+    "versionName": "2.0.0",
     "zipUrl": "https://hengcui19-rose.github.io/study-monitor-updates/web.zip",
-    "sha256": "9c961b4820f96f9fb26b9efd2d8d65b9ba5cd61bbaa283160ac1e9ca68ee4898",
-    "minNativeVersionCode": 4,
-    "changelog": "v1.3.0：修复按钮无响应、新增自检/诊断、更新面板（更新源/检查/导入/回退）"
+    "sha256": "06b8942a71f3ad11a7212bb3d402a5cf91fd193328676f7010875082abd1a6d2",
+    "minNativeVersionCode": 5,
+    "changelog": "网页 v2.0.0"
   },
   "apk": {
-    "versionCode": 4,
-    "versionName": "1.3",
+    "versionCode": 5,
+    "versionName": "2.0",
     "url": "https://hengcui19-rose.github.io/study-monitor-updates/StudyMonitor.apk",
-    "sha256": "67150d0347f729db39e05448d4eed8442317d4107455fb3329229084be8b1b0f",
-    "changelog": "v1.3：内置 manifest 自动更新、自检面板"
+    "sha256": "6a692801e8c26b483e0c47fca383c2c553ffa801cb1872d96c56f1b2be0e9145",
+    "changelog": "APK v2.0"
   }
 }
