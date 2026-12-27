@@ -1,0 +1,17 @@
+{
+  "web": {
+    "versionCode": 130,
+    "versionName": "1.3.0",
+    "zipUrl": "https://hengcui19-rose.github.io/study-monitor-updates/web.zip",
+    "sha256": "9c961b4820f96f9fb26b9efd2d8d65b9ba5cd61bbaa283160ac1e9ca68ee4898",
+    "minNativeVersionCode": 4,
+    "changelog": "v1.3.0：修复按钮无响应、新增自检/诊断、更新面板（更新源/检查/导入/回退）"
+  },
+  "apk": {
+    "versionCode": 4,
+    "versionName": "1.3",
+    "url": "https://hengcui19-rose.github.io/study-monitor-updates/StudyMonitor.apk",
+    "sha256": "67150d0347f729db39e05448d4eed8442317d4107455fb3329229084be8b1b0f",
+    "changelog": "v1.3：内置 manifest 自动更新、自检面板"
+  }
+}
