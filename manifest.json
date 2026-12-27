@@ -1,11 +1,11 @@
 {
   "web": {
-    "versionCode": 201,
-    "versionName": "2.0.1",
+    "versionCode": 202,
+    "versionName": "2.0.2",
     "zipUrl": "https://hengcui19-rose.github.io/study-monitor-updates/web.zip",
-    "sha256": "6989300f1efffa47e4657c6cf9775ebe90753e3fa8039c861f4535bc51f23901",
+    "sha256": "e8bdf5c6e58a197a01294627f9ba3f3a53968380bb9a7581b3e3c4d22e36aaa1",
     "minNativeVersionCode": 7,
-    "changelog": "网页 v2.0.1"
+    "changelog": "网页 v2.0.2"
   },
   "apk": {
     "versionCode": 7,
