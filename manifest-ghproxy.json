@@ -1,0 +1,17 @@
+{
+  "web": {
+    "versionCode": 210,
+    "versionName": "2.1.0",
+    "zipUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/hengcui19-rose/study-monitor-updates/main/web.zip",
+    "sha256": "bb30b39b566df449ef20786e9a4f74eefb56c76da40e81a8df8f3791a9282e3f",
+    "minNativeVersionCode": 7,
+    "changelog": "网页 v2.1.0"
+  },
+  "apk": {
+    "versionCode": 8,
+    "versionName": "2.3",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hengcui19-rose/study-monitor-updates/main/StudyMonitor.apk",
+    "sha256": "fb1d49dffb238eaa5f221dc0929a33d4ed8b89387eefe90292ea2aaf9de78582",
+    "changelog": "APK v2.3"
+  }
+}
