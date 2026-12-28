@@ -8,10 +8,10 @@
     "changelog": "网页 v2.1.0"
   },
   "apk": {
-    "versionCode": 8,
-    "versionName": "2.3",
+    "versionCode": 9,
+    "versionName": "2.4",
     "url": "https://ghproxy.net/https://raw.githubusercontent.com/hengcui19-rose/study-monitor-updates/main/StudyMonitor.apk",
-    "sha256": "fb1d49dffb238eaa5f221dc0929a33d4ed8b89387eefe90292ea2aaf9de78582",
-    "changelog": "APK v2.3"
+    "sha256": "ff1c1dd3b54f1b234bd60774f49283e0dab5e7562084a44758e2f97464712178",
+    "changelog": "APK v2.4"
   }
 }
