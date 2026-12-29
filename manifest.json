@@ -1,17 +1,17 @@
 {
   "web": {
-    "versionCode": 214,
-    "versionName": "2.1.4",
+    "versionCode": 215,
+    "versionName": "2.1.5",
     "zipUrl": "https://hengcui19-rose.github.io/study-monitor-updates/web.zip",
-    "sha256": "8086b1bcf914fa63c4b822b1e709b5d966da953a34a5f608995021c28b646a52",
+    "sha256": "c4ff6c105c0434b546afb3a6a3eb60d1990b813c9780107d5afcd99a4d4dc185",
     "minNativeVersionCode": 7,
-    "changelog": "网页 v2.1.4"
+    "changelog": "网页 v2.1.5"
   },
   "apk": {
-    "versionCode": 13,
-    "versionName": "2.8",
+    "versionCode": 14,
+    "versionName": "2.9",
     "url": "https://hengcui19-rose.github.io/study-monitor-updates/StudyMonitor.apk",
-    "sha256": "2424def9a3a98a509e624bc13b71069f4b6d9dd036c68419e4882d500318ed6f",
-    "changelog": "APK v2.8"
+    "sha256": "84373a493d3506364ec71bef201b361d7848e69c374cbfb29b9c01b04c8979b6",
+    "changelog": "APK v2.9"
   }
 }
